@@ -71,7 +71,7 @@ ABBREVIATION/
 | [`CADD`](CADD) | — | Computer-Aided Drug Design | — |
 | [`FBI`](FBI) | BIO222 | Fundamentals of Biomedical Informatics | [2026](FBI/FBI%202026) |
 | [`FOB-I`](FOB-I) | BIO101 | Foundations of Biology I | [2024](FOB-I/FOB-I%202024) · [2025](FOB-I/FOB-I%202025) |
-| [`FOB-II`](FOB-II) | BIO201 | Foundations of Biology II | [2025](FOB-II/FOB-II%202025) |
+| [`FOB-II`](FOB-II) | BIO201 | Foundations of Biology II | [2025](FOB-II/FOB-II%202025) · [2026](FOB-II/FOB-II%202026) |
 | [`IQB`](IQB) | BIO213 | Introduction to Quantitative Biology | [2025](IQB/IQB%202025) |
 
 ## Social Sciences & Humanities
