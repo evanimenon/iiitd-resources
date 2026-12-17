@@ -111,6 +111,8 @@ Contributions are welcome! If you're adding or updating files:
 3. **Update this README** when you add a new course or offering
 4. Submit a pull request with a brief description of changes
 
+**Using an AI coding agent?** Point your agent to [`AGENTS.md`](AGENTS.md) alongside your local course folder—it guides the agent to confirm course details (with [IIITD TechTree](https://techtree.iiitd.edu.in/) lookup), filter out personal files, keep token usage low, and match this repository's structure before making changes.
+
 ---
 
 ## Contributors
@@ -123,6 +125,7 @@ Contributions are welcome! If you're adding or updating files:
 | **Dishank** — [github.com/dishank82](https://github.com/dishank82) | DSA 2026 |
 | **Zaid Aftab** — [github.com/Zaid-Aftab](https://github.com/Zaid-Aftab) | BE 2025, PNS Section B 2025 |
 | **Akash Adur** — [github.com/akash-adur](https://github.com/akash-adur) | IIS 2025 |
+| **Pratyaksh** — [github.com/LoneWolf4713](https://github.com/LoneWolf4713) | Added `AGENTS.md` and AI-assisted contribution guide |
 
 ---
 
