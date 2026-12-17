@@ -1,0 +1,17 @@
+Lecture-24 -- Graph-Theory-III: Cuts, Vertex Cuts, Edge Cuts
+Diptapriyo Majumdar
+•
+Nov 26
+The concepts of vertex cuts, edge cuts have been introduced. No attachment added, as it was difficult to prepare lecture notes in scribed structure.
+
+Vertex cut: A set S ⊊ V is a vertex cut (or separating set) of G if G−S is disconnected. A vertex v is a cut vertex if {v}is a vertex cut, i.e. G − {v} is disconnected.
+
+Cut: A cut of G is an ordered pair (A, B) of subsets of V such that A ∪ B= V, A ∩ B = ∅, A \neq ∅, B \neq ∅.
+That is, a cut is a partition of V into two non-empty parts; in particular B = V \A.
+
+Edge-Cut: For a cut (A, B) of G, the edge cut determined by (A, B) is E(A, B) = {(u, v) ∈ E : u ∈ A, v ∈ B},
+
+A lemma statement crossing lemma was introduced and proved.
+Crossing Lemma: Let (A, B) be a cut of G, and let W : v_0, v_1, . . . , v_k be a walk in G with v_0 ∈ A and v_k ∈ B. Then some edge v(_i − 1, v_i) of W belongs to E(A, B).
+
+Another statement that was proved: Let G be a connected graph and F \susbeteq E(G) be an edge cut of G, then there exists a cut (A, B) of G such that E_G(A, B) \subseteq F. 

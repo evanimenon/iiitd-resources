@@ -1,0 +1,10 @@
+Lecture-22 -- Graph-Theory-I: Basic Terminologies
+Diptapriyo Majumdar
+•
+Nov 20
+Graph theory fundamentals. Vertices, Edges, Degree of a vertex. Basics of undirected graphs. Proof of the following 3 statements.
+(i) Handshaking Lemma.
+(ii) For a simple graph with at least 2 vertices, there are 2 vertices that have the same degree.
+(iii) For every undirected graph, the number of odd degree vertices is even.
+
+A short note attached that also has some related materials. 

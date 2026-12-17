@@ -1,0 +1,9 @@
+Lecture-23 -- Graph-Theory-II: Walks, Path, Connectivity, Cuts
+Diptapriyo Majumdar
+•
+Nov 20
+Concept of walks, paths, connectivity.
+Bipartite graphs, complete graphs, cycles.
+2 crucial statements.
+
+A short note attached. book

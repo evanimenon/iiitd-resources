@@ -1,0 +1,5 @@
+Lecture-6 -- Proof-I: Direct and Contrapositive Proofs
+
+Note - 
+Direct proof and Proof by Contraposition.
+Some of the proofs in the scribbles are available in Chapter-1, Section-1.7.4, 1.7.5, 1.7.6.

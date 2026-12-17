@@ -1,0 +1,11 @@
+Lecture-17 -- Combinatorics-I: Introduction to Counting
+Diptapriyo Majumdar
+•
+Oct 20
+Understanding various counting techniques from the first principle.
+Few examples were discussed using PRODUCT RULE.
+
+Chatper-6, Section-6.1.1 of Rosen's book.
+Example-1, Example-7, Example-10. 
+
+Please see other examples, i.e. Examples-2, 3, 4, 5 also. 

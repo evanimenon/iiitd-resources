@@ -1,0 +1,10 @@
+Lecture-11 -- Proof-VI: Strong Induction and Contradiction
+Diptapriyo Majumdar
+•
+Sep 14
+Statements proved are:
+(1) Fundamental Theorem of Arithmetic. -- Chapter-5, Section-5.2.3.
+(2) There are infinitely many primes. -- Chapter-4, Section-4.3, Theorem-3.
+(3) A 2^n*2^n checkerboard can be filled with triminoes. -- Chapter-5 Section-5.1.
+
+Each of the references are from Rosen's Book.

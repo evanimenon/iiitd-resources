@@ -1,0 +1,6 @@
+Lecture-14 -- Set-Theory-IV: Diagonalization and Uncountable Sets
+Diptapriyo Majumdar
+•
+Oct 14
+Section-2.5.3 of Rosen's book.
+Proof that the set of all real numbers of countable by using Diagonalization. 

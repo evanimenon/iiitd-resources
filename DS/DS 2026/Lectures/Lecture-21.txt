@@ -1,0 +1,7 @@
+Lecture-21 -- Combinatorics-V: More Counting Techniques
+Diptapriyo Majumdar
+•
+Nov 20
+More counting techniques: Permutation with Repetition, Combination with Repetition.
+
+Chapter-6: Section-6.5.1, 6.5.2, 6.5.3 from Rosen's Book. 

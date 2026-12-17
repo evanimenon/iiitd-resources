@@ -1,0 +1,15 @@
+Lecture-7 -- Proof-II: Proof by Contradiction
+
+The class was taught in board. Hence, no scribbles. Here are the list of statements whose proofs were done in detail.
+(i) For every integer n, if n^2 is even, then n is even.
+(ii) sqrt(2) is irrational.
+(iii) For every integer n, n^2 is divisible by 3 if and only if n is divisible by 3.
+(iv) For every integer n, n^2 >= n. Proof by Cases.
+(v) For every two positive integers x and y, if both xy and x + y are even, then both x and y are even.
+
+For the following statement, it was discussed how to provide an explicit counterexample.
+(iv) For every integer n, if n^2 is positive, then n is positive: explained with explicit counterexample why this is false.
+
+Reading materials: Chapter-1, Section-1.7.7 from Rosen's Book.
+-- Example-11, Example-12, Example-13, Example 17. Also see other examples in this Section-1.7.7 of Chapter-1 of Rosen's book.
+-- for the statements that are not proved in Rosen's book, you have to refer to the notes that you have written down in the notebook during the class.
