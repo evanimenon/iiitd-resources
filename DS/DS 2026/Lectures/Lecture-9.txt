@@ -1,0 +1,9 @@
+Lecture-9 -- Proof-IV: Principle of Mathematical Induction
+
+The class was taught using board. Hence no scribbles. Here is a list of statements for which proof by induction was discussed.
+(1) For every positive integer n, 1 + 3 + .... + (2n-1) = n^2.
+(2) For every nonnegative integer n, n(n+1)(n+2) is divisible by 6.
+(3) For every positive integer n, A intersection (B1 union B2 union .... union B_n) = Union_{i=1}^n (A intersection B_i).
+(4) For every nonnegative integer n, 7^{n+2} + 8^{2n + 1} is divisible by 57.
+
+Materials are available in Chapter-5, Section-5.1.7 of Rosen's book. Example-1, 2, 3, 4, 5, 6, 7, 8, 9.

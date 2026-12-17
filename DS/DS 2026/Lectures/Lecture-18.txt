@@ -1,0 +1,8 @@
+Lecture-18 -- Combinatorics-II: Pigeon Hole Principle
+Diptapriyo Majumdar
+•
+Oct 31
+Section-6.2 of Rosen's book.
+Theorem-1, Corollary-1, and Theorem-2. 
+Some examples discussed.
+Example-5, Example-6, Exercise-15, 16, 17.

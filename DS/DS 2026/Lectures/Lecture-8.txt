@@ -1,0 +1,8 @@
+Lecture-8 -- Proof-III: Set Theory Basics and Proof Continued on Sets
+
+Class was taught over the board. Hence no scribbles. 
+
+Fundamentals on set theory was discussed that includes basic set operations, union, intersection, cartesian product etc.
+Also, a statement proof on sets was discussed. The statement is A intersection (B union C) = (A intersection B) union (A intersection C).
+
+Reading materials is available in Section-2.1 and Section-2.2 of Chapter-2 from Rosen's book on Discrete Mathematics.

@@ -1,0 +1,9 @@
+Lecture-16 -- Relations-II: Equivalence relation and partial order
+Diptapriyo Majumdar
+•
+Oct 14
+(i) Concept of Equivalence Class. Equivalence relation provides a partition of a set.
+(ii) Concept of maximal element, minimal element, greatest element, least (smallest) element.
+(iii) Concept of total order, chain, and antichain. 
+
+Chapter-9 -- Section-9.5, Theorem-1 and Theorem-2. Also, Section-9.6. 

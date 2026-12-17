@@ -1,0 +1,7 @@
+[Small clarification to Note-24th August]
+Dear students,
+Kindly keep in mind the following crucial sentences for additional clarification in the context of remainder, quotient etc written in the attached scribbles of 24th August.
+(i) When n is divided by k, the quotient is d, and the remainder is r, then r = n (mod k). Note that k is a positive integer while n is an integer and 0 <= r <= k.
+(ii) Subsequently, a ≡ b (mod m) means that a - b is divisible by m. In English it is said that a is congruent to b modulo m. Note that m is a positive integer while a and b are integers.
+
+Please feel free to do any correction to the notes on 24th August based on the above two clarifications. I want to clarify that (i) will be used time to time in subsequent classes.

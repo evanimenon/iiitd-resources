@@ -1,0 +1,9 @@
+Lecture-15 -- Relations-I: Relations on a set
+Diptapriyo Majumdar
+•
+Oct 14
+(i) Basic properties of relations on a set.
+(ii) Equivalence relations, partial order.
+(iii) Some examples proof on equivalence relation and partial order.
+
+Chapter-9 -- Section-9.1, 9.5, 9.6. 

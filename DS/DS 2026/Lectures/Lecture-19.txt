@@ -1,0 +1,12 @@
+Lecture-19 --Combinatorics-III: Permutations and Combinations
+Diptapriyo Majumdar
+•
+Oct 31
+All from Chapter-6 of Rosen's Book.
+Section-6.3 of Rosen's Book.
+Theorem-1, Theorem-2.
+Examples-1, 2, 3, 4, 5, 6, 7, 8, 9, 10.
+Definition-1 on Combinatorial Proof.
+Combinatorial Identities proof by bijective proof or double-counting argument (Section-6.4 of Rosen's Book)
+n Choose k = n Choose (n-k).
+n Choose k = (n - 1 Choose k - 1) + (n - 1 Choose k). 

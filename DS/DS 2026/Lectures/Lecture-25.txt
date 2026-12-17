@@ -1,0 +1,14 @@
+Lecture-25 -- Graph-Theory-IV: Isomorphism of Graphs
+Diptapriyo Majumdar
+•
+Nov 26
+Concepts of graph homomorphism and graph isomorphism were introduced. Few statements were also proved.
+
+Statement-1: 
+Let f : V(G) →V(H) be an isomorphism. Then:
+
+(a) |V(G)| = |V(H)| and |E(G)| = |E(H)|;
+
+(b) deg_H(f(v)) = deg_G(v) for every vertex v of G.
+
+Statement-2: A simple graph G is bipartite if and only if there is a homomorphism from G to K_2 (a complete graph with 2 vertices).

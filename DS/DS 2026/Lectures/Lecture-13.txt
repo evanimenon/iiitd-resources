@@ -1,0 +1,11 @@
+Lecture-13 -- Set-Theory-II: Cardinality and Countable Sets
+Diptapriyo Majumdar
+•
+Oct 7
+The class was taught over the board. Hence no scribbles.
+The concept of countable and uncountable sets. The proof of the following theorems discussed.
+(i) The set of all odd positive integers is countable.
+(ii) The set of all integers is countable.
+(iii) If A is a countable set and B is a subset of A, then B is countable.
+
+Reading Materials: Rosen's book; Chapter-2, Section-2.6.1 and Section-2.6.2

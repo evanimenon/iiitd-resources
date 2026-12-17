@@ -1,0 +1,8 @@
+Lecture-20 -- Combinatorics-IV: Combinatorial Identities
+Diptapriyo Majumdar
+•
+Oct 31
+Chapter-6 Section-6.4.
+Combinatorial Proofs of 
+(i) VANDERMONDE's IDENTITY.
+(ii) Theorem-4 proof -- screenshot of the identity attached. book

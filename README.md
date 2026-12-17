@@ -50,7 +50,7 @@ ABBREVIATION/
 | Folder | Course Code | Course Name | Offerings |
 | ------ | ----------- | ----------- | --------- |
 | [`DM`](DM) | — | Discrete Mathematics | [2025](DM/DM%202025) |
-| [`DS`](DS) | MTH210 | Discrete Structures | [2025](DS/DS%202025) |
+| [`DS`](DS) | MTH210 | Discrete Structures | [2025](DS/DS%202025) · [2026](DS/DS%202026) |
 | [`LA`](LA) | MTH100 | Linear Algebra | [2024](LA/LA%202024) |
 | [`M3`](M3) | MTH203 | Multivariate Calculus | [2026](M3/M3%202026) |
 | [`M4`](M4) | — | Maths IV | [Section A 2026](M4/M4-A%202026) |

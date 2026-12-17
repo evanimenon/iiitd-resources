@@ -1,0 +1,8 @@
+Lecture-26 -- Final Takeaways
+Diptapriyo Majumdar
+•
+Nov 26
+One statement on graph isomorphism was proved.
+Statement: Let g: V(G) -> V(H) be a graph isomorphism. Then, G is connected if and only if H is connected.
+
+Finally, an algorithm was taught and how principle of strong mathematical induction was used to prove its correctness was discussed. 
